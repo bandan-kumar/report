@@ -4233,5 +4233,82 @@
     }
    }
   }
+ },
+ {
+  "date": "2026-12-02",
+  "apps": {
+   "dietplan": {
+    "rating": 4.7,
+    "ratingCount": 1924,
+    "version": "5.4",
+    "ranks": {
+     "diet plan": 1,
+     "7 day diet plan": 11,
+     "diet planner": 13,
+     "weight loss diet": 29,
+     "weight loss plan": 30,
+     "diet plan weight loss": 16,
+     "meal planner for weight loss": 3,
+     "healthy meal planner": 30,
+     "weight loss planner": 19,
+     "meal planner": 92
+    },
+    "android": {
+     "rating": 4.2,
+     "reviews": "858",
+     "installs": "100K+"
+    }
+   },
+   "upkee": {
+    "rating": 5,
+    "ratingCount": 3,
+    "version": "1.0.3",
+    "ranks": {
+     "house cleaning schedule": 19,
+     "cleaning schedule": 32,
+     "cleaning schedule app": 31,
+     "house cleaning": 79,
+     "housework": 74,
+     "house cleaning checklist free": 34,
+     "house cleaning app": 25,
+     "weekly cleaning schedule": 60,
+     "home cleaning schedule free": 42,
+     "home chores": 84
+    }
+   },
+   "caloric": {
+    "rating": 4.52,
+    "ratingCount": 178,
+    "version": "1.7.1",
+    "ranks": {},
+    "android": {
+     "rating": 4.4,
+     "reviews": "631",
+     "installs": "100K+"
+    }
+   },
+   "locateus": {
+    "rating": 4.86,
+    "ratingCount": 7,
+    "version": "1.03",
+    "ranks": {},
+    "android": {
+     "rating": 4.4,
+     "reviews": "630",
+     "installs": "10K+"
+    }
+   },
+   "keto": {
+    "rating": 4.67,
+    "ratingCount": 9399,
+    "version": "5.1.6",
+    "ranks": {},
+    "android": {
+     "rating": 4.3,
+     "reviews": "26K",
+     "installs": "1M+"
+    }
+   }
+  }
  }
 ]

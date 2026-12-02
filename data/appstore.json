@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-02",
   "country": "us",
   "apps": {
     "dietplan": {
@@ -53,23 +53,23 @@
         },
         {
           "term": "7 day diet plan",
-          "rank": 10
+          "rank": 11
         },
         {
           "term": "diet planner",
-          "rank": 12
+          "rank": 13
         },
         {
           "term": "weight loss diet",
-          "rank": 25
+          "rank": 29
         },
         {
           "term": "weight loss plan",
-          "rank": 48
+          "rank": 30
         },
         {
           "term": "diet plan weight loss",
-          "rank": 17
+          "rank": 16
         },
         {
           "term": "meal planner for weight loss",
@@ -77,30 +77,30 @@
         },
         {
           "term": "healthy meal planner",
-          "rank": 34
+          "rank": 30
         },
         {
           "term": "weight loss planner",
-          "rank": 16
+          "rank": 19
         },
         {
           "term": "meal planner",
-          "rank": null
+          "rank": 92
         }
       ],
       "compare": {
-        "n": 30,
+        "n": 31,
         "phrases": [
           "diet plan",
           "meal planner",
           "weight loss diet"
         ],
-        "rating": 4.73,
-        "ratingCount": 17747,
-        "daysSinceUpdate": 14,
-        "languages": 1.0,
-        "sizeMB": 157,
-        "updatedWithin14Days": 16
+        "rating": 4.74,
+        "ratingCount": 12236,
+        "daysSinceUpdate": 21,
+        "languages": 1,
+        "sizeMB": 131,
+        "updatedWithin14Days": 14
       }
     },
     "upkee": {
@@ -142,11 +142,11 @@
       "keywords": [
         {
           "term": "house cleaning schedule",
-          "rank": 21
+          "rank": 19
         },
         {
           "term": "cleaning schedule",
-          "rank": 33
+          "rank": 32
         },
         {
           "term": "cleaning schedule app",
@@ -154,31 +154,31 @@
         },
         {
           "term": "house cleaning",
-          "rank": 73
+          "rank": 79
         },
         {
           "term": "housework",
-          "rank": null
+          "rank": 74
         },
         {
           "term": "house cleaning checklist free",
-          "rank": 53
+          "rank": 34
         },
         {
           "term": "house cleaning app",
-          "rank": 24
+          "rank": 25
         },
         {
           "term": "weekly cleaning schedule",
-          "rank": 65
+          "rank": 60
         },
         {
           "term": "home cleaning schedule free",
-          "rank": 55
+          "rank": 42
         },
         {
           "term": "home chores",
-          "rank": 123
+          "rank": 84
         }
       ],
       "compare": {
@@ -188,11 +188,11 @@
           "cleaning schedule"
         ],
         "rating": 4.76,
-        "ratingCount": 1604,
-        "daysSinceUpdate": 14,
+        "ratingCount": 1605,
+        "daysSinceUpdate": 11,
         "languages": 8.0,
         "sizeMB": 81,
-        "updatedWithin14Days": 9
+        "updatedWithin14Days": 10
       }
     },
     "caloric": {
@@ -278,7 +278,7 @@
       },
       "android": {
         "rating": 4.4,
-        "reviews": "628",
+        "reviews": "630",
         "installs": "10K+"
       }
     },
@@ -287,7 +287,7 @@
       "name": "Keto Diet App: Keto Manager",
       "url": "https://apps.apple.com/us/app/keto-diet-app-keto-manager/id1475764462",
       "rating": 4.67,
-      "ratingCount": 9398,
+      "ratingCount": 9399,
       "version": "5.1.6",
       "updated": "2026-08-18",
       "firstReleased": "2019-11-08",
