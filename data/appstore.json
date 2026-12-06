@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-06",
   "country": "us",
   "apps": {
     "dietplan": {
@@ -97,7 +97,7 @@
         ],
         "rating": 4.74,
         "ratingCount": 10857,
-        "daysSinceUpdate": 21,
+        "daysSinceUpdate": 22,
         "languages": 1.0,
         "sizeMB": 128,
         "updatedWithin14Days": 14
@@ -146,7 +146,7 @@
         },
         {
           "term": "cleaning schedule",
-          "rank": 32
+          "rank": 34
         },
         {
           "term": "cleaning schedule app",
@@ -178,7 +178,7 @@
         },
         {
           "term": "home chores",
-          "rank": 124
+          "rank": 129
         }
       ],
       "compare": {
@@ -188,8 +188,8 @@
           "cleaning schedule"
         ],
         "rating": 4.77,
-        "ratingCount": 1179,
-        "daysSinceUpdate": 18,
+        "ratingCount": 1180,
+        "daysSinceUpdate": 19,
         "languages": 8.0,
         "sizeMB": 73,
         "updatedWithin14Days": 8
