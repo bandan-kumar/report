@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "country": "us",
   "apps": {
     "dietplan": {
@@ -97,7 +97,7 @@
         ],
         "rating": 4.73,
         "ratingCount": 12251,
-        "daysSinceUpdate": 8,
+        "daysSinceUpdate": 9,
         "languages": 1,
         "sizeMB": 164,
         "updatedWithin14Days": 18
@@ -162,7 +162,7 @@
         },
         {
           "term": "house cleaning checklist free",
-          "rank": 38
+          "rank": 40
         },
         {
           "term": "house cleaning app",
@@ -189,10 +189,10 @@
         ],
         "rating": 4.74,
         "ratingCount": 565,
-        "daysSinceUpdate": 21,
+        "daysSinceUpdate": 22,
         "languages": 7.0,
         "sizeMB": 73,
-        "updatedWithin14Days": 7
+        "updatedWithin14Days": 5
       }
     },
     "caloric": {
@@ -235,7 +235,7 @@
       },
       "android": {
         "rating": 4.4,
-        "reviews": "632",
+        "reviews": "633",
         "installs": "100K+"
       }
     },
@@ -278,7 +278,7 @@
       },
       "android": {
         "rating": 4.4,
-        "reviews": "643",
+        "reviews": "644",
         "installs": "10K+"
       }
     },
