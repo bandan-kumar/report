@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-19",
   "country": "us",
   "apps": {
     "dietplan": {
@@ -7,7 +7,7 @@
       "name": "Diet Plan: Daily Meal Planner",
       "url": "https://apps.apple.com/us/app/diet-plan-daily-meal-planner/id719586528",
       "rating": 4.7,
-      "ratingCount": 1923,
+      "ratingCount": 1924,
       "version": "5.4",
       "updated": "2026-08-19",
       "firstReleased": "2013-10-25",
@@ -43,7 +43,7 @@
       },
       "android": {
         "rating": 4.2,
-        "reviews": "860",
+        "reviews": "861",
         "installs": "100K+"
       },
       "keywords": [
@@ -61,7 +61,7 @@
         },
         {
           "term": "weight loss diet",
-          "rank": 29
+          "rank": 30
         },
         {
           "term": "weight loss plan",
@@ -85,21 +85,21 @@
         },
         {
           "term": "meal planner",
-          "rank": 56
+          "rank": 57
         }
       ],
       "compare": {
-        "n": 31,
+        "n": 32,
         "phrases": [
           "diet plan",
           "meal planner",
           "weight loss diet"
         ],
         "rating": 4.74,
-        "ratingCount": 10297,
-        "daysSinceUpdate": 8,
-        "languages": 1,
-        "sizeMB": 163,
+        "ratingCount": 9696,
+        "daysSinceUpdate": 9,
+        "languages": 1.0,
+        "sizeMB": 152,
         "updatedWithin14Days": 18
       }
     },
@@ -146,11 +146,11 @@
         },
         {
           "term": "cleaning schedule",
-          "rank": 33
+          "rank": 32
         },
         {
           "term": "cleaning schedule app",
-          "rank": 30
+          "rank": 32
         },
         {
           "term": "house cleaning",
@@ -162,15 +162,15 @@
         },
         {
           "term": "house cleaning checklist free",
-          "rank": 40
+          "rank": 38
         },
         {
           "term": "house cleaning app",
-          "rank": 20
+          "rank": 16
         },
         {
           "term": "weekly cleaning schedule",
-          "rank": 23
+          "rank": 45
         },
         {
           "term": "home cleaning schedule free",
@@ -182,16 +182,16 @@
         }
       ],
       "compare": {
-        "n": 17,
+        "n": 18,
         "phrases": [
           "house cleaning schedule",
           "cleaning schedule"
         ],
         "rating": 4.74,
-        "ratingCount": 705,
-        "daysSinceUpdate": 17,
-        "languages": 8,
-        "sizeMB": 74,
+        "ratingCount": 570,
+        "daysSinceUpdate": 21,
+        "languages": 7.0,
+        "sizeMB": 73,
         "updatedWithin14Days": 6
       }
     },
