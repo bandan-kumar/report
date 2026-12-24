@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-24",
   "country": "us",
   "apps": {
     "dietplan": {
@@ -61,15 +61,15 @@
         },
         {
           "term": "weight loss diet",
-          "rank": 16
+          "rank": 15
         },
         {
           "term": "weight loss plan",
-          "rank": 36
+          "rank": 37
         },
         {
           "term": "diet plan weight loss",
-          "rank": 12
+          "rank": 14
         },
         {
           "term": "meal planner for weight loss",
@@ -77,29 +77,29 @@
         },
         {
           "term": "healthy meal planner",
-          "rank": 43
+          "rank": 45
         },
         {
           "term": "weight loss planner",
-          "rank": 21
+          "rank": 19
         },
         {
           "term": "meal planner",
-          "rank": 69
+          "rank": 71
         }
       ],
       "compare": {
-        "n": 33,
+        "n": 32,
         "phrases": [
           "diet plan",
           "meal planner",
           "weight loss diet"
         ],
-        "rating": 4.73,
-        "ratingCount": 10460,
+        "rating": 4.72,
+        "ratingCount": 11409,
         "daysSinceUpdate": 14,
-        "languages": 1,
-        "sizeMB": 140,
+        "languages": 1.0,
+        "sizeMB": 154,
         "updatedWithin14Days": 17
       }
     },
@@ -150,47 +150,47 @@
         },
         {
           "term": "cleaning schedule app",
-          "rank": 30
+          "rank": 29
         },
         {
           "term": "house cleaning",
-          "rank": 92
+          "rank": 96
         },
         {
           "term": "housework",
-          "rank": null
+          "rank": 169
         },
         {
           "term": "house cleaning checklist free",
-          "rank": 55
+          "rank": 56
         },
         {
           "term": "house cleaning app",
-          "rank": 23
+          "rank": 24
         },
         {
           "term": "weekly cleaning schedule",
-          "rank": 60
+          "rank": 67
         },
         {
           "term": "home cleaning schedule free",
-          "rank": 64
+          "rank": 60
         },
         {
           "term": "home chores",
-          "rank": 163
+          "rank": 161
         }
       ],
       "compare": {
-        "n": 17,
+        "n": 18,
         "phrases": [
           "house cleaning schedule",
           "cleaning schedule"
         ],
         "rating": 4.78,
-        "ratingCount": 1066,
-        "daysSinceUpdate": 17,
-        "languages": 8,
+        "ratingCount": 898,
+        "daysSinceUpdate": 20,
+        "languages": 8.0,
         "sizeMB": 73,
         "updatedWithin14Days": 8
       }
@@ -278,7 +278,7 @@
       },
       "android": {
         "rating": 4.4,
-        "reviews": "652",
+        "reviews": "657",
         "installs": "10K+"
       }
     },
